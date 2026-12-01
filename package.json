@@ -22,7 +22,7 @@
     "@types/bun": "1.4.5",
     "chrome-types": "0.1.465",
     "oxfmt": "0.80.0",
-    "oxlint": "1.94.0",
+    "oxlint": "1.95.0",
     "oxlint-tsgolint": "7.0.2008",
     "sharp": "0.35.5",
     "turbo": "2.11.13",
