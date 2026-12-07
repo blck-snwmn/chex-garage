@@ -18,7 +18,7 @@
     "release": "bun scripts/release.ts"
   },
   "devDependencies": {
-    "@changesets/cli": "3.0.3",
+    "@changesets/cli": "3.1.0",
     "@types/bun": "1.4.5",
     "chrome-types": "0.1.465",
     "oxfmt": "0.80.0",
