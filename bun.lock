@@ -7,7 +7,7 @@
       "devDependencies": {
         "@changesets/cli": "3.1.0",
         "@types/bun": "1.4.5",
-        "chrome-types": "0.1.467",
+        "chrome-types": "0.1.468",
         "oxfmt": "0.81.0",
         "oxlint": "1.96.0",
         "oxlint-tsgolint": "7.0.2009",
@@ -65,7 +65,7 @@
         "@happy-dom/global-registrator": "21.0.4",
         "@types/bun": "1.4.5",
         "@types/turndown": "5.0.6",
-        "chrome-types": "0.1.467",
+        "chrome-types": "0.1.468",
         "typescript": "7.0.2",
         "vitest": "5.1.2",
       },
@@ -593,7 +593,7 @@
 
     "chai": ["chai@6.3.0", "", {}, "sha512-XWAtwJ6OHO+tj0EKCs0Y2UamnyOxseZWltU4x2U2wh8g4AigdjwvtUjvLP2tqkA/avxHEtzxNaqGq/YGNwckKg=="],
 
-    "chrome-types": ["chrome-types@0.1.467", "", {}, "sha512-YQhb5TR6jEiJaOttku0zwyhuBEkYpI7ziAE17aQcf+6TmHDLmqABVjqT59g/Ecu+Wb+vO0ULHR7bJ4UJWuZfcw=="],
+    "chrome-types": ["chrome-types@0.1.468", "", {}, "sha512-kTyXPoXznoP9lJBPgwJ4FhvQC3v9LPRV4L/DpaNmthIuaJhhrU8RYgHNocadnG1gAMIELj+I/IXJ9X6ZWuUlCQ=="],
 
     "commander": ["commander@8.3.0", "", {}, "sha512-OkTL9umf+He2DZkUq8f8J9of7yL6RJKI24dVITBmNfZBmri9zYZQrKkuXiKhyfPSu8tUhnVBB1iKXevvnlR4Ww=="],
 
