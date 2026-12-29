@@ -1,7 +1,4 @@
 {
   "files": [],
-  "references": [
-    { "path": "packages/build-utils" },
-    { "path": "scripts" }
-  ]
+  "references": [{ "path": "packages/build-utils" }, { "path": "scripts" }]
 }
