@@ -21,7 +21,7 @@
     "@changesets/cli": "3.2.0",
     "@types/bun": "1.4.5",
     "chrome-types": "0.1.470",
-    "oxfmt": "0.83.0",
+    "oxfmt": "0.84.0",
     "oxlint": "1.98.0",
     "sharp": "0.35.6",
     "tsrs": "7.1.0",
