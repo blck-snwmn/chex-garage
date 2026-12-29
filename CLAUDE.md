@@ -47,14 +47,21 @@ bun run build      # 4. Verify build
 
 ```
 chex-garage/
-├── extensions/           # All Chrome extensions (Manifest V3)
-│   ├── article-deck/   # Article processing & Marp slides (Gemini AI)
-│   ├── graft/          # Image/media handling
-│   └── reprise/        # YouTube loop control (React + Tailwind)
+├── extensions/           # Maintained Chrome extensions (Manifest V3); absent while there are none
 ├── packages/
 │   └── build-utils/    # Shared build utilities (icon generation with sharp)
+├── archive/              # Unmaintained code, mirroring the root layout
+│   ├── extensions/     # article-deck, distill, graft, markify, native-bridge, reprise
+│   └── packages/       # distill-server, native-bridge
 └── scripts/            # Build/release scripts
 ```
+
+### Archive
+
+- `archive/` is not maintained. It is outside the Bun workspaces and excluded from CI, oxfmt, and Renovate.
+- Do not edit, build, or update dependencies in `archive/`. Use it as reference code only.
+- Relative paths to root config files (`../../`) inside archived folders are broken on purpose. They resolve again once a folder is moved back.
+- To use an archived folder, follow the steps in the Archive section of `README.md`.
 
 ### TypeScript Configuration
 
@@ -72,11 +79,7 @@ chex-garage/
 
 ### Extension-Specific Notes
 
-Each extension has its own `CLAUDE.md` with detailed documentation. See:
-
-- `extensions/reprise/CLAUDE.md` - YouTube loop control
-- `extensions/article-deck/CLAUDE.md` - Article to slides
-- `extensions/graft/CLAUDE.md` - UserScript manager
+Each extension has its own `CLAUDE.md` with detailed documentation.
 
 ## Tooling
 

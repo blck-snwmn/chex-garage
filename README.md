@@ -2,11 +2,26 @@
 
 A Bun-based monorepo for Chrome extensions (Manifest V3).
 
-## Extensions
+## Layout
 
-- [Reprise](extensions/reprise/) - YouTube video loop control with custom start/end times
-- [Article Deck](extensions/article-deck/) - Generate slides from page content
-- [Graft](extensions/graft/) - Personal UserScript manager
+- `extensions/` - Maintained Chrome extensions (currently none; create the directory when adding one)
+- `packages/` - Shared packages used by the extensions
+- `archive/` - Extensions and packages that are no longer maintained
+
+## Archive
+
+[archive/](archive/) mirrors the root layout and is kept as reference code. It is excluded from the Bun workspaces, CI, formatting, and Renovate, so its dependencies are not updated.
+
+To use something from the archive, move it back to the same path without the `archive/` prefix (for example, `archive/extensions/reprise` to `extensions/reprise`), then:
+
+1. Add its path to `references` in the root `tsconfig.json`.
+2. Update its dependencies and run `bun install`.
+3. Run the format, lint, test, and build commands.
+
+Some extensions work together with a package. Move both back:
+
+- `extensions/distill` and `packages/distill-server`
+- `extensions/native-bridge` and `packages/native-bridge`
 
 ## Build
 
